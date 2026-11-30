@@ -2,7 +2,7 @@
 
 Te cortaron el cable del freno. Baja en mototaxi desde un cerro de Lima hasta la playa, esquiva lo que venga y llega entero. Simulador 3D para navegador, en celular o PC.
 
-**[▶ Jugar ahora](https://bryanlizana.github.io/test-game-004/)** — no requiere instalación.
+**[▶ Jugar ahora](https://bryanlizana.github.io/torito-sin-control-game-004/)** — no requiere instalación.
 
 ![Pantalla de inicio de ¡Torito sin control!](assets/capturas/inicio.jpg)
 
